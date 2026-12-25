@@ -1,0 +1,5 @@
+frame_id: map
+return_home: true
+home: {name: start, x: 6.108, y: 0.1, yaw: 0.0}
+waypoints:
+  - {name: short_forward, x: 6.7, y: 0.1, yaw: 0.0}

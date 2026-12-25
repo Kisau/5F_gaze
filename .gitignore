@@ -1,0 +1,35 @@
+# Python and ROS build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+desktop_build/
+desktop_install/
+desktop_log/
+build/
+install/
+log/
+
+# The original project is fetched at a pinned commit by setup_desktop.sh.
+upstream_native_nav2/
+
+# Runtime and experimental output
+*.log
+*.jsonl
+straight_experiments/*
+!straight_experiments/report.md
+!straight_experiments/metrics.json
+!straight_experiments/comparison.png
+!straight_experiments/baseline_16m/
+!straight_experiments/rpp_16m/
+!straight_experiments/dwb_diagnostic_3m/
+!straight_experiments/dwb_diagnostic_6m/
+straight_experiments/dwb_diagnostic_3m/*
+straight_experiments/dwb_diagnostic_6m/*
+!straight_experiments/dwb_diagnostic_3m/evaluations.csv.xz
+!straight_experiments/dwb_diagnostic_6m/evaluations.csv.xz
+
+# Editor and local files
+.vscode/
+.idea/
+*.swp
+.DS_Store

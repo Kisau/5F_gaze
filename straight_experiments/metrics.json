@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "DWB original",
+    "status": "succeeded",
+    "sign_flips": 208,
+    "angular_std_rad_s": 0.057,
+    "y_range_m": 0.0447,
+    "y_std_m": 0.0102,
+    "plan_y_std_m": 0.0092
+  },
+  {
+    "variant": "DWB weights 16/12",
+    "status": "succeeded",
+    "sign_flips": 23,
+    "angular_std_rad_s": 0.0663,
+    "y_range_m": 0.0811,
+    "y_std_m": 0.0211,
+    "plan_y_std_m": 0.0135
+  },
+  {
+    "variant": "DWB lookahead 0.3m",
+    "status": "succeeded",
+    "sign_flips": 12,
+    "angular_std_rad_s": 0.0198,
+    "y_range_m": 0.0684,
+    "y_std_m": 0.0144,
+    "plan_y_std_m": 0.0191
+  },
+  {
+    "variant": "DWB both",
+    "status": "succeeded",
+    "sign_flips": 9,
+    "angular_std_rad_s": 0.0186,
+    "y_range_m": 0.0797,
+    "y_std_m": 0.0255,
+    "plan_y_std_m": 0.0135
+  },
+  {
+    "variant": "RPP run 1",
+    "status": "succeeded",
+    "sign_flips": 0,
+    "angular_std_rad_s": 0.0032,
+    "y_range_m": 0.0479,
+    "y_std_m": 0.0151,
+    "plan_y_std_m": 0.0135
+  },
+  {
+    "variant": "RPP run 2",
+    "status": "succeeded",
+    "sign_flips": 0,
+    "angular_std_rad_s": 0.0037,
+    "y_range_m": 0.0508,
+    "y_std_m": 0.016,
+    "plan_y_std_m": 0.0135
+  }
+]
